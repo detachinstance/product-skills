@@ -8,9 +8,7 @@
 
 Votre agent part d’un problème et rédige la spécification dont l’équipe a besoin pour décider ou développer. Il distingue ce que vous savez, ce que vous supposez et ce qu’il reste à vérifier.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-spec.jpg"><img src="../../assets/exemples/detach-product-spec.webp" alt="Une demande et l’exemple rédigé qui la précise" width="600"></picture>
-
-« Il faut un bouton Export » devient un exemple que l’équipe peut tester.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-spec.jpg"><img src="../../assets/exemples/detach-product-spec.webp" alt="« Il faut un bouton Export » devient un exemple que l’équipe peut tester." width="600"></picture>
 
 ### Exemples de demandes
 
@@ -55,9 +53,7 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent starts from a problem and writes the spec your team needs to decide or build. It keeps what you know apart from what you assume and what still needs checking.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-spec-en.jpg"><img src="../../assets/exemples/detach-product-spec-en.webp" alt="A request and the written example that makes it precise" width="600"></picture>
-
-“We need an Export button” becomes an example the team can test.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-spec-en.jpg"><img src="../../assets/exemples/detach-product-spec-en.webp" alt="“We need an Export button” becomes an example the team can test." width="600"></picture>
 
 ### Things to ask
 

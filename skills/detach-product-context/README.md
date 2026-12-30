@@ -8,9 +8,7 @@
 
 Votre agent rassemble sur une page l’essentiel de votre produit : à qui il s’adresse, votre vocabulaire, vos objectifs, vos limites. Chacun la lit avant de travailler, et vous n’avez plus à tout réexpliquer.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-context.jpg"><img src="../../assets/exemples/detach-product-context.webp" alt="Des notes éparses et une fiche produit" width="600"></picture>
-
-Les informations éparses trouvent leur place. Le budget manque, et la page le dit.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-context.jpg"><img src="../../assets/exemples/detach-product-context.webp" alt="Les informations éparses trouvent leur place. Le budget manque, et la page le dit." width="600"></picture>
 
 ### Exemples de demandes
 
@@ -55,9 +53,7 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent puts the key facts about your product on one page: who uses it, the words you use, your goals and your limits. People and agents read it before they start, so you don't have to explain everything again.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-context-en.jpg"><img src="../../assets/exemples/detach-product-context-en.webp" alt="Scattered notes and a product sheet" width="600"></picture>
-
-Scattered facts find their place. The budget is missing, and the page says so.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-context-en.jpg"><img src="../../assets/exemples/detach-product-context-en.webp" alt="Scattered facts find their place. The budget is missing, and the page says so." width="600"></picture>
 
 ### Things to ask
 

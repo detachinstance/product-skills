@@ -8,9 +8,7 @@
 
 Votre agent prépare vos entretiens avec des utilisateurs, puis analyse les transcriptions. Chaque constat s’appuie sur des citations exactes, avec leur emplacement dans le texte.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-interviews.jpg"><img src="../../assets/exemples/detach-product-interviews.webp" alt="Une question d’entretien corrigée et une fiche de réponses" width="600"></picture>
-
-Une question qui soufflait la réponse est remplacée. Ce que répond le client est classé dans les faits.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-interviews.jpg"><img src="../../assets/exemples/detach-product-interviews.webp" alt="Une question qui soufflait la réponse est remplacée. Ce que répond le client est classé dans les faits." width="600"></picture>
 
 ### Exemples de demandes
 
@@ -59,9 +57,7 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent prepares your user interviews, then works out what people really said. Every finding comes with exact quotes and where to find them in the transcript.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-interviews-en.jpg"><img src="../../assets/exemples/detach-product-interviews-en.webp" alt="A corrected interview question and a sheet of answers" width="600"></picture>
-
-A question that hinted at its own answer is replaced. The customer’s reply is filed as a fact.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-interviews-en.jpg"><img src="../../assets/exemples/detach-product-interviews-en.webp" alt="A question that hinted at its own answer is replaced. The customer’s reply is filed as a fact." width="600"></picture>
 
 ### Things to ask
 

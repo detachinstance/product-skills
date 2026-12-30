@@ -8,9 +8,7 @@
 
 Votre agent compare votre produit aux autres options de vos clients pour vous aider à prendre une décision. Chaque affirmation renvoie à une source et à sa date de lecture.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-market.jpg"><img src="../../assets/exemples/detach-product-market.webp" alt="Un tableau comparatif avec ses sources" width="600"></picture>
-
-Chaque case indique sa source. Sans source fiable, elle reste « à vérifier ».
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-market.jpg"><img src="../../assets/exemples/detach-product-market.webp" alt="Chaque case indique sa source. Sans source fiable, elle reste « à vérifier »." width="600"></picture>
 
 ### Exemples de demandes
 
@@ -53,9 +51,7 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent compares your product with whatever else your customers could use, so you can make a decision. Every claim points to a source and the date it was read.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-market-en.jpg"><img src="../../assets/exemples/detach-product-market-en.webp" alt="A comparison table with its sources" width="600"></picture>
-
-Every cell shows its source. Without a reliable one, it stays marked “to check”.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-market-en.jpg"><img src="../../assets/exemples/detach-product-market-en.webp" alt="Every cell shows its source. Without a reliable one, it stays marked “to check”." width="600"></picture>
 
 ### Things to ask
 
