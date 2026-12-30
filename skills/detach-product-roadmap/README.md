@@ -8,6 +8,10 @@
 
 Votre agent vous aide à choisir ce que l’équipe fait en premier et à expliquer ce choix. Il part de votre objectif et du temps réellement disponible, puis dit clairement ce qui ne sera pas fait.
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-roadmap.jpg"><img src="../../assets/exemples/detach-product-roadmap.webp" alt="Une feuille de route en trois colonnes" width="600"></picture>
+
+Un développeur part en mai : l’export passe dans la colonne suivante.
+
 ### Exemples de demandes
 
 - « Classe ces douze idées pour le prochain trimestre, on est deux développeurs. »
@@ -48,6 +52,10 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 ## English
 
 Your agent helps you choose what the team does first, and explain why. It starts from your goal and the time you really have, and it's clear about what won't get done.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-roadmap.jpg"><img src="../../assets/exemples/detach-product-roadmap.webp" alt="A roadmap in three columns" width="600"></picture>
+
+A developer leaves in May, so the export feature moves to the next column. The text in the picture is in French.
 
 ### Things to ask
 

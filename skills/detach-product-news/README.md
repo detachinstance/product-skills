@@ -8,6 +8,10 @@
 
 Votre agent annonce ce qui a changé dans votre produit : notes de version pour vos utilisateurs, point d’avancement pour l’équipe ou la direction, message en cas de retard ou d’incident. Il vérifie que chaque nouveauté est bien disponible avant d’en parler, et ne cache pas les mauvaises nouvelles.
 
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-news.jpg"><img src="../../assets/exemples/detach-product-news.webp" alt="Une nouveauté et les trois textes qui l’annoncent" width="600"></picture>
+
+Une nouveauté donne une note de version, un e-mail et un post.
+
 ### Exemples de demandes
 
 - « Rédige les notes de la version 3.2 à partir des commits. »
@@ -50,6 +54,10 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 ## English
 
 Your agent tells people what changed in your product: release notes for users, a progress update for your team or management, a message when something is late or broken. It checks that a feature is really available before announcing it, and it doesn't bury bad news.
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-news.jpg"><img src="../../assets/exemples/detach-product-news.webp" alt="A new feature and the three texts that announce it" width="600"></picture>
+
+One new feature becomes a release note, an email and a post. The text in the picture is in French.
 
 ### Things to ask
 
