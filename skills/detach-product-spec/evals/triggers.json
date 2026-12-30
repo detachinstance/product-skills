@@ -1,0 +1,12 @@
+[
+  {"query": "Écris la spec de l'export comptable, les devs commencent lundi", "should_trigger": true},
+  {"query": "can you write a PRD for shared folders pls", "should_trigger": true},
+  {"query": "Découpe cette fonctionnalité en user stories avec des critères d'acceptation", "should_trigger": true},
+  {"query": "Is this spec ready for the engineers? tell me what's missing", "should_trigger": true},
+  {"query": "On nous réclame un mode hors connexion, je sais pas si ça vaut le coup de creuser. Fais-moi une page pour en décider", "should_trigger": true},
+  {"query": "We open the new booking page on Thursday, check we're ready against the spec", "should_trigger": true},
+  {"query": "Implement the export button described in spec.md", "should_trigger": false},
+  {"query": "Classe ces douze idées pour le prochain trimestre", "should_trigger": false},
+  {"query": "Write the release notes for version 4.2", "should_trigger": false},
+  {"query": "Prépare les questions pour mes entretiens avec des clients", "should_trigger": false}
+]

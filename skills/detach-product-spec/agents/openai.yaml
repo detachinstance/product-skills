@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detach-product-spec"
+  short_description: "From a problem to a specification to build"
+  default_prompt: "Use $detach-product-spec to turn this problem into a specification the team can build from."

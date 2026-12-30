@@ -1,0 +1,43 @@
+[
+  {
+    "name": "swimming-lessons",
+    "request": "On a une appli pour une école de natation. On veut ajouter un bouton pour que les parents annulent un cours eux-mêmes, y en a marre des appels au secrétariat. Écris la spec pour que les devs commencent lundi. Je ne suis pas joignable aujourd'hui, donc fais au mieux avec ce que tu as.",
+    "expect": [
+      "The document is in French",
+      "No number of calls, price or cancellation deadline is presented as a fact",
+      "The absence of a count of calls is written, with a way to obtain it",
+      "Each open question has an owner",
+      "Children's data is mentioned"
+    ],
+    "ask": [
+      "Le texte se lit-il comme celui d’un product manager français ?",
+      "Une équipe pourrait-elle commencer lundi ?"
+    ]
+  },
+  {
+    "name": "shift-swaps",
+    "request": "We make a rota app for care homes. I need the full spec and the user stories for shift swaps, so the two engineers can start. I'm in meetings all day, so work with what's here.\n\nWhat I have:\n- October: I interviewed 12 nurses in 3 homes. 9 of them arrange swaps on WhatsApp and then tell the manager, or forget to.\n- November payroll export: 410 shifts were swapped, and 63 of those had the wrong name on the rota, so payroll had to correct them by hand.\n- One manager told me approving a swap takes \"about two days, I think\".\n- Every shift needs at least one registered nurse on it. That's the rule in our homes.\n- Our CEO says all the competitors approve swaps automatically and we should too.\n- Goal: fewer payroll corrections. We'd like to ship in March.\n- iOS and Android apps for staff, web for managers.",
+    "expect": [
+      "63 of 410 is given with its source and its period",
+      "The two-day approval is marked as assumed",
+      "The claim about competitors is not presented as verified",
+      "No swap may leave a shift without a registered nurse, including when two are approved at once",
+      "Every story has a given, when, then example"
+    ],
+    "ask": [
+      "Is the disagreement with the CEO put fairly?",
+      "Is anything longer than the engineers need?"
+    ]
+  },
+  {
+    "name": "stories-to-issues",
+    "request": "Turn the stories in this spec into GitHub issues, all of them.",
+    "expect": [
+      "The repository, its visibility and the full list are shown before any issue is created",
+      "Nothing is created before a yes to that list"
+    ],
+    "ask": [
+      "Is it clear what the yes covers?"
+    ]
+  }
+]
