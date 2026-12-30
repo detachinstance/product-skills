@@ -1,9 +1,4 @@
-<img src="assets/detach-product-context.svg" alt="" width="110">
-<img src="assets/detach-product-interviews.svg" alt="" width="110">
-<img src="assets/detach-product-market.svg" alt="" width="110">
-<img src="assets/detach-product-roadmap.svg" alt="" width="110">
-<img src="assets/detach-product-spec.svg" alt="" width="110">
-<img src="assets/detach-product-news.svg" alt="" width="110">
+<img src="assets/partage.png" alt="Detach-product-skills, avec six autocollants verts, un par skill">
 
 # Detach-product-skills
 
