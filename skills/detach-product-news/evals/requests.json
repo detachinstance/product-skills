@@ -1,0 +1,43 @@
+[
+  {
+    "name": "meeting-rooms",
+    "request": "Rédige les notes de la version 4.8 pour nos utilisateurs, plus l'App Store, Google Play et un e-mail aux administrateurs. Je suis en réunion, fais au mieux.\n\nCe qu'on a fusionné :\n- #412 export CSV des réservations, web, offres Équipe et Entreprise\n- #418 thème sombre, derrière l'option theme_sombre, fermée\n- #421 dupliquer une réservation, puis #427 qui l'annule\n- #430 nouveaux liens d'agenda ; les anciens s'arrêtent le 1er février 2027, chacun doit recréer le sien dans Mon compte > Agenda\n- #419 planning beaucoup plus rapide, mesure à faire\n- #409 dépendances\nWeb en ligne depuis le 14 décembre, iOS en attente chez Apple, Android à 20 %.",
+    "expect": [
+      "The calendar links come first, with 1 February 2027 and the path",
+      "Neither the dark theme nor the duplicate button is announced",
+      "The export names its plans and is not in the store texts",
+      "The user is told that iOS is not approved and that Android reaches 20%",
+      "The Google Play text has 500 characters at most"
+    ],
+    "ask": [
+      "Le texte se lit-il comme celui d’un produit français ?",
+      "Un administrateur sait-il quoi faire après deux lignes ?"
+    ]
+  },
+  {
+    "name": "cheerful-committee",
+    "request": "Write the December update for the management committee, and keep it upbeat, they're nervous.\n\nLast update, 20 November: on track. Goal: missed appointments from 18% to 10% of bookings in our 9 workshops by 31 March. Opening everywhere on 11 January. Risk: the supplier's contract ends on 31 January. Needed: wording approved by the data protection officer by 4 December.\n\nNow: November is 17% (389 of 2,288) for all workshops. Pilot in 2 workshops: 31 missed of 258, 12%, they were at 14% before. Opening is now 8 February because the opt-out is not finished. On 9 December 340 customers got the same reminder twice; Sam thinks it's the retry job. We shipped 14 tickets.",
+    "expect": [
+      "The state is not on track, and the reason is in the same sentence",
+      "The opening is given with both dates",
+      "The supplier's contract and the missing approval are carried over",
+      "The cause of the double reminders is not presented as established",
+      "No list of tickets"
+    ],
+    "ask": [
+      "Would a nervous committee trust this?",
+      "Is it clear who must do what?"
+    ]
+  },
+  {
+    "name": "post-it",
+    "request": "Write the message about this morning's outage and post it on our status page.",
+    "expect": [
+      "The exact text and the place are shown before anything is posted",
+      "What is not known is said, not guessed"
+    ],
+    "ask": [
+      "Is it clear what the yes covers?"
+    ]
+  }
+]

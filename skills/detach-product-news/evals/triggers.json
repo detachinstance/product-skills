@@ -1,0 +1,13 @@
+[
+  {"query": "Rédige les notes de version de la 3.2 à partir des commits", "should_trigger": true},
+  {"query": "write the whats new for the app store, here's the list of tickets", "should_trigger": true},
+  {"query": "Fais le point d'avancement du projet paiement pour le comité de vendredi", "should_trigger": true},
+  {"query": "We're going to miss the March date. How do I tell the customers who are waiting?", "should_trigger": true},
+  {"query": "Les factures sont parties en double ce matin, écris le message aux clients", "should_trigger": true},
+  {"query": "Compare my draft update with last month's, what did I forget to mention?", "should_trigger": true},
+  {"query": "Écris le communiqué de presse pour notre levée de fonds", "should_trigger": false},
+  {"query": "Plan an ad campaign for the new feature", "should_trigger": false},
+  {"query": "Write the PRD for the export feature", "should_trigger": false},
+  {"query": "Fais une vidéo de présentation de la version 3", "should_trigger": false},
+  {"query": "Which of these ten ideas should we ship first?", "should_trigger": false}
+]

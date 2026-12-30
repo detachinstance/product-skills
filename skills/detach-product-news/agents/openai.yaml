@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detach-product-news"
+  short_description: "Release notes and honest progress updates"
+  default_prompt: "Use $detach-product-news to write the release notes from what changed since the last version."
