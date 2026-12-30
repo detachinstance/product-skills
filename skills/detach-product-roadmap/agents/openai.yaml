@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detach-product-roadmap"
+  short_description: "Choose what comes first, and explain why"
+  default_prompt: "Use $detach-product-roadmap to choose what this team does first and explain what it leaves out."

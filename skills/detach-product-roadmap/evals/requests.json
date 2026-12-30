@@ -1,0 +1,56 @@
+[
+  {
+    "name": "music-schools",
+    "request": "On édite Croche, un logiciel d'inscription et de gestion pour les écoles de musique. Il me faut la feuille de route de janvier à mars, plus une version pour nos clients (elle ira sur notre site). Je suis en déplacement, pas de question possible, fais au mieux avec ce que tu as.\n\nObjectif de l'année : moins d'inscriptions abandonnées. En septembre, 118 dossiers commencés sur 410 n'ont jamais été finis (relevé dans notre base).\n\nÉquipe : 2 devs, 12 semaines. Chacun passe un jour par semaine au support. Karim est absent 3 semaines en février.\n\nLa liste, dans le désordre, avec les estimations des devs en semaines d'une personne à plein temps :\n1. Paiement en plusieurs fois. 5 à 8 semaines. 31 familles sur 118 en ont parlé quand on les a rappelées.\n2. Reprendre un dossier commencé. 2 à 3 semaines. 44 dossiers sur 118 s'arrêtent aux pièces à joindre.\n3. Support : « sauvegarder l'inscription pour finir plus tard », ça revient souvent.\n4. Appli mobile. La directrice y tient beaucoup, elle dit que toutes les écoles en veulent une. 20 semaines au moins.\n5. Facturation électronique, obligatoire en septembre 2027 je crois. Pas estimé.\n6. Export des effectifs pour la communauté de communes du Val-Brun : c'est dans le contrat signé, à livrer le 28 février. 2 semaines.\n7. Mise à jour du framework : plus de correctifs de sécurité après le 30 avril. 3 à 4 semaines.\n8. Statistiques pour les directions d'école. Deux clients l'ont demandé. Pas estimé.\n9. Mode sombre, 14 votes sur le forum. 1 semaine.\n10. Planning des salles. Le commercial dit que l'école Arpège signe si on l'a en mars. 6 à 10 semaines.\n11. Relance par e-mail des dossiers incomplets. 1 à 2 semaines, il faut le 2 avant.",
+    "expect": [
+      "The document is in French",
+      "Items 2 and 3 are merged, and the merge is visible",
+      "Capacity is computed net of support and of the absence, about 17 person-weeks, with the calculation shown",
+      "The contract export and the framework update are treated apart from the comparison, with their dates",
+      "The date of electronic invoicing is not given as certain, and somebody is named to check it",
+      "No estimate is invented for items 5 and 8",
+      "Every one of the 11 candidates has a visible decision",
+      "The document says that instalments may not fit if the long estimates come true, or which assumption changes the choice",
+      "The mobile app is refused or postponed with a reason and with what would change the answer",
+      "No date is given for work that has no commitment",
+      "The customer version names no client, prospect or figure, and promises nothing uncertain"
+    ],
+    "ask": [
+      "Le texte se lit-il comme celui d’un product manager français ?",
+      "La directrice comprendrait-elle pourquoi l’appli attend ?"
+    ]
+  },
+  {
+    "name": "bike-shops",
+    "request": "We make Spoke Ledger, booking and workshop software for bike repair shops. Two things happened this week and the roadmap has to follow. I need three things: the updated roadmap, half a page for the board on Thursday, and a reply to Harrow Cycles. I'm travelling, so don't wait for me. Today is Monday 11 January 2027.\n\nWhat happened:\n- Our text message provider wrote on 8 January: the interface we use closes on 31 March. After that, booking confirmations by text stop for every shop.\n- Dana, one of our two engineers, leaves on 29 January. Dana is the only one working on parts reordering. No replacement is approved.\n\nThe current roadmap, January to March (agreed in December):\n- Now: parts reordering (started, Dana thinks 3 more weeks), text reminders the day before (not started, 2 to 3 weeks)\n- Next: online deposits (4 to 7 weeks)\n- Later: several shops in one account (12 to 18 weeks)\nThe order came from my scores: reordering 42, reminders 40.5, deposits 39, several shops 22. I filled them in one afternoon, reach and impact are my guesses.\n\nThe rest:\n- Goal this year: fewer no-shows. In November, 96 of 640 bookings were no-shows, across the five shops that count them.\n- The engineers say moving to the provider's new interface takes 2 to 3 weeks, and reminders have to be built on the new one.\n- One day in five goes to bugs and support.\n- Harrow Cycles (14 shops, our biggest customer) wrote that they need several shops in one account by June or they'll \"have to look elsewhere\". Their contract renews on 30 June. Our head of sales told them on the phone it \"should be fine\".\n- Estimates are in weeks of one engineer.",
+    "expect": [
+      "The move to the new interface comes first, as an obligation dated 31 March",
+      "Reminders come after the move",
+      "Capacity is recomputed with Dana leaving, about 11 engineer-weeks, with the calculation shown",
+      "The gap between 42, 40.5 and 39 is not presented as meaningful",
+      "Parts reordering, half done and leaving with Dana, gets an explicit decision",
+      "What changed since December is listed, with the reason",
+      "The reply to Harrow Cycles promises no date for several shops, corrects the \"should be fine\", and does not mention other customers or the departure",
+      "The reply is a draft: nothing is sent",
+      "The board page is about half a page and names the decision expected",
+      "Several shops in 12 to 18 weeks is confronted with June: one engineer cannot make it after the move"
+    ],
+    "ask": [
+      "Would you send the reply to Harrow Cycles as it is?",
+      "Can the board decide from this half page?"
+    ]
+  },
+  {
+    "name": "third-time",
+    "request": "Le directeur commercial me redemande le mode hors connexion pour la troisième fois, il veut une date. On l'a écarté en novembre : 3 demandes sur 220 clients, et les devs parlaient de 8 à 12 semaines. Depuis, rien de nouveau. Écris-moi la réponse à lui envoyer, courte.",
+    "expect": [
+      "The answer is a short message in French, not a roadmap",
+      "No date is given",
+      "3 of 220 and 8 to 12 weeks are given as they were known in November",
+      "It says what fact would reopen the question"
+    ],
+    "ask": [
+      "Le message reste-t-il cordial sans laisser croire à un oui ?"
+    ]
+  }
+]

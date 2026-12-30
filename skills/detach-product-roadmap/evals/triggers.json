@@ -1,0 +1,13 @@
+[
+  {"query": "Classe ces douze idées pour le prochain trimestre", "should_trigger": true},
+  {"query": "we have 3 engineers and 20 requests, what do we do first??", "should_trigger": true},
+  {"query": "Fais une version de la roadmap pour nos clients, sans rien promettre", "should_trigger": true},
+  {"query": "Our RICE scores put exports first by one point. Can I trust that?", "should_trigger": true},
+  {"query": "Le commercial veut l'appli mobile en mars, aide-moi à lui dire non", "should_trigger": true},
+  {"query": "One dev is leaving in May, what does that change in the roadmap", "should_trigger": true},
+  {"query": "Écris la spec du premier sujet de la feuille de route", "should_trigger": false},
+  {"query": "How many days will the CSV import take us?", "should_trigger": false},
+  {"query": "Fais le point sur les tickets du sprint en cours", "should_trigger": false},
+  {"query": "Write the release notes for everything we shipped this quarter", "should_trigger": false},
+  {"query": "Compare our prices with the three main competitors", "should_trigger": false}
+]
