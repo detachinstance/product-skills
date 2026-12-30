@@ -55,9 +55,9 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent puts the key facts about your product on one page: who uses it, the words you use, your goals and your limits. People and agents read it before they start, so you don't have to explain everything again.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-context.jpg"><img src="../../assets/exemples/detach-product-context.webp" alt="Scattered notes and a product sheet" width="600"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-context-en.jpg"><img src="../../assets/exemples/detach-product-context-en.webp" alt="Scattered notes and a product sheet" width="600"></picture>
 
-Scattered facts find their place. The budget is missing, and the page says so. The text in the picture is in French.
+Scattered facts find their place. The budget is missing, and the page says so.
 
 ### Things to ask
 

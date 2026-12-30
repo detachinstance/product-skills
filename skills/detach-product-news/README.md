@@ -55,9 +55,9 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent tells people what changed in your product: release notes for users, a progress update for your team or management, a message when something is late or broken. It checks that a feature is really available before announcing it, and it doesn't bury bad news.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-news.jpg"><img src="../../assets/exemples/detach-product-news.webp" alt="A new feature and the three texts that announce it" width="600"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-news-en.jpg"><img src="../../assets/exemples/detach-product-news-en.webp" alt="A new feature and the three texts that announce it" width="600"></picture>
 
-One new feature becomes a release note, an email and a post. The text in the picture is in French.
+One new feature becomes a release note, an email and a post.
 
 ### Things to ask
 

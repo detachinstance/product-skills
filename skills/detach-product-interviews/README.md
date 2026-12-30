@@ -59,9 +59,9 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent prepares your user interviews, then works out what people really said. Every finding comes with exact quotes and where to find them in the transcript.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-interviews.jpg"><img src="../../assets/exemples/detach-product-interviews.webp" alt="A corrected interview question and a sheet of answers" width="600"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-interviews-en.jpg"><img src="../../assets/exemples/detach-product-interviews-en.webp" alt="A corrected interview question and a sheet of answers" width="600"></picture>
 
-A question that hinted at its own answer is replaced. The customer’s reply is filed as a fact. The text in the picture is in French.
+A question that hinted at its own answer is replaced. The customer’s reply is filed as a fact.
 
 ### Things to ask
 
