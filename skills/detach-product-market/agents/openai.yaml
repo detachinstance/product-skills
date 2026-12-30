@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detach-product-market"
+  short_description: "Compare competitors with dated sources"
+  default_prompt: "Use $detach-product-market to compare the alternatives and help us make this decision."

@@ -1,0 +1,12 @@
+[
+  {"query": "Compare-nous à nos trois concurrents, on doit décider jeudi si on baisse nos prix", "should_trigger": true},
+  {"query": "what do people use instead of our app?? need it for a go/no go", "should_trigger": true},
+  {"query": "Notre comparatif date de mars, tu peux vérifier ce qui a changé ?", "should_trigger": true},
+  {"query": "How much does Typeform charge for 1,000 responses a month, and is tax included?", "should_trigger": true},
+  {"query": "Le directeur dit que tous les concurrents ont une offre gratuite, c'est vrai ?", "should_trigger": true},
+  {"query": "Check the facts in our 'us vs them' page before it goes live", "should_trigger": true},
+  {"query": "Estime la taille du marché européen des logiciels de paie", "should_trigger": false},
+  {"query": "How do other apps handle undo after deleting a message?", "should_trigger": false},
+  {"query": "Écris la page de vente qui explique pourquoi nous sommes meilleurs", "should_trigger": false},
+  {"query": "Rank these twelve features for next quarter", "should_trigger": false}
+]
