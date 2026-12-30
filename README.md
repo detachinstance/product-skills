@@ -29,7 +29,7 @@ npx skills add detachinstance/product-skills --skill detach-product-spec
 
 Formulez ensuite vos demandes à votre agent comme d’habitude.
 
-Pour créer des sites, des textes et des vidéos, consultez [Detach-skills](https://github.com/detachinstance/skills).
+Pour créer des sites, des textes et des vidéos, consultez [Detach-design-skills](https://github.com/detachinstance/design-skills).
 
 ### Licence
 
@@ -60,7 +60,7 @@ npx skills add detachinstance/product-skills --skill detach-product-spec
 
 Then talk to your agent as usual.
 
-To make websites, copy and videos, see [Detach-skills](https://github.com/detachinstance/skills).
+To make websites, copy and videos, see [Detach-design-skills](https://github.com/detachinstance/design-skills).
 
 ### Licence
 
