@@ -51,7 +51,7 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent helps you choose what the team does first, and explain why. It starts from your goal and the time you really have, and it's clear about what won't get done.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-roadmap-en.jpg"><img src="../../assets/exemples/detach-product-roadmap-en.webp" alt="A developer leaves in May, so the export feature moves to the next column." width="600"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-roadmap-en.jpg"><img src="../../assets/exemples/detach-product-roadmap-en.webp" alt="A developer is leaving in May, so the export feature moves to the next column." width="600"></picture>
 
 ### Things to ask
 

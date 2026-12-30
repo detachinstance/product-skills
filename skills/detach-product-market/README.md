@@ -51,7 +51,7 @@ Ce skill est gratuit, y compris pour un usage commercial. Pour le revendre ou en
 
 Your agent compares your product with whatever else your customers could use, so you can make a decision. Every claim points to a source and the date it was read.
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-market-en.jpg"><img src="../../assets/exemples/detach-product-market-en.webp" alt="Every cell shows its source. Without a reliable one, it stays marked “to check”." width="600"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="../../assets/exemples/detach-product-market-en.jpg"><img src="../../assets/exemples/detach-product-market-en.webp" alt="Every cell shows its source. Without a reliable one, it stays “unverified”." width="600"></picture>
 
 ### Things to ask
 
