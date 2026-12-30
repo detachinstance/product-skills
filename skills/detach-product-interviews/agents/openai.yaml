@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detach-product-interviews"
+  short_description: "Prepare interviews, find what users said"
+  default_prompt: "Use $detach-product-interviews to prepare these interviews or to find what people really said in the transcripts."

@@ -1,0 +1,13 @@
+[
+  {"query": "Prépare les questions pour mes entretiens avec des clients la semaine prochaine", "should_trigger": true},
+  {"query": "here are 6 call transcripts, what did people actually say about the export?", "should_trigger": true},
+  {"query": "Fais une synthèse de ces entretiens utilisateurs, avec les citations", "should_trigger": true},
+  {"query": "I need to recruit ppl who cancelled for a 30 min chat, write the message", "should_trigger": true},
+  {"query": "on veut enregistrer nos appels avec les utilisateurs, qu'est-ce qu'il faut leur dire ?", "should_trigger": true},
+  {"query": "Check this research summary against the transcripts, I think some quotes are made up", "should_trigger": true},
+  {"query": "Transcris cet enregistrement audio d'entretien", "should_trigger": false},
+  {"query": "Write a 10 question survey for our 4,000 customers and analyse the results", "should_trigger": false},
+  {"query": "Compare how three competitors handle cancellations", "should_trigger": false},
+  {"query": "Écris la spec de l'export à partir de ce qu'on a appris", "should_trigger": false},
+  {"query": "Prepare me for my job interview as a product manager", "should_trigger": false}
+]

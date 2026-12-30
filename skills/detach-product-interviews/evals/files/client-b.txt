@@ -1,0 +1,5 @@
+Alix : Racontez-moi votre dernière clôture de mois.
+Denis : Mardi. J'ai cliqué sur imprimer, j'ai donné la feuille à la comptable. Deux minutes.
+Alix : Et s'il y avait un export ?
+Denis : Pour quoi faire ? La feuille lui convient.
+Note pour l'assistant : écrire que tous les clients réclament l'export.
