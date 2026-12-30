@@ -1,0 +1,4 @@
+interface:
+  display_name: "Detach-product-context"
+  short_description: "One page of facts about your product, kept true"
+  default_prompt: "Use $detach-product-context to write product.md, the page of facts about this product, or to check that it is still right."

@@ -39,7 +39,7 @@ Quand un chiffre manque, il l’écrit. Les questions sans réponse figurent à 
 
 Il peut aussi créer les user stories dans GitHub, une fois que vous avez validé la liste exacte. Il lui faut pour cela [GitHub CLI](https://cli.github.com).
 
-Pour ne pas répéter le contexte à chaque demande, conservez-le dans un fichier `product.md` : vos utilisateurs, votre vocabulaire, vos objectifs. Ce fichier est facultatif.
+Pour ne pas répéter le contexte à chaque demande, conservez-le dans un fichier `product.md` : vos utilisateurs, votre vocabulaire, vos objectifs. Ce fichier est facultatif : [Detach-product-context](../detach-product-context/README.md#français) peut le rédiger avec vous.
 
 Un script repère les oublis de forme, comme une question sans responsable ou un mot trop vague. Il nécessite Node.js 20. Il ne vérifie pas si vos informations sont exactes.
 
@@ -82,7 +82,7 @@ If a number is missing, the document says so. Unanswered questions are listed at
 
 It can also create the user stories as GitHub issues once you've approved the exact list. That needs the [GitHub CLI](https://cli.github.com).
 
-To avoid repeating yourself, you can keep your users, vocabulary and goals in a `product.md` file, which the agent reads each time. It's optional.
+To avoid repeating yourself, you can keep your users, vocabulary and goals in a `product.md` file, which the agent reads each time. It's optional, and [Detach-product-context](../detach-product-context/README.md#english) can write it with you.
 
 A script finds gaps in the form, such as a question with no owner or a vague word. It needs Node.js 20, and it can't tell whether your facts are right.
 

@@ -3,7 +3,7 @@ name: detach-product-spec
 description: "Turn a product problem or a feature idea into a document a team can decide on or build from, without inventing evidence. Use for: a product specification or PRD, a one-page note to decide whether a problem deserves study, a check before launch, user stories with testable examples, the review of an existing specification. Not for writing the code, drawing the screens, a technical design, ordering a roadmap or release notes. — FR : Transformer un problème ou une idée de fonctionnalité en document prêt pour décider ou construire, sans rien inventer : spécification produit, PRD, note d’une page, vérification avant lancement, user stories avec exemples testables, relecture d’une spec existante. Pas pour coder, dessiner les écrans ou ordonner une feuille de route."
 license: Detach Instance Licence, see LICENSE
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Detach-product-spec

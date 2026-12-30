@@ -1,0 +1,13 @@
+[
+  {"query": "J'en ai marre de réexpliquer notre produit à chaque nouvelle conversation, tu peux écrire ça quelque part ?", "should_trigger": true},
+  {"query": "create a product.md for this repo pls", "should_trigger": true},
+  {"query": "Est-ce que notre product.md est encore à jour ?", "should_trigger": true},
+  {"query": "We decided yesterday to drop text reminders for good, write it where the other agents will see it", "should_trigger": true},
+  {"query": "On dit tantôt commande, tantôt réservation. Fixe un mot par chose pour toute l'équipe", "should_trigger": true},
+  {"query": "How do I get both Claude Code and Codex to read our product facts before they start?", "should_trigger": true},
+  {"query": "Écris la spec de l'export comptable", "should_trigger": false},
+  {"query": "Remember my corrections: no exclamation marks, on all my projects", "should_trigger": false},
+  {"query": "Set up a documentation site for our API", "should_trigger": false},
+  {"query": "Ajoute à CLAUDE.md la commande pour lancer les tests", "should_trigger": false},
+  {"query": "Compare our product with its three main competitors", "should_trigger": false}
+]
