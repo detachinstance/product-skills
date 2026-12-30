@@ -19,6 +19,23 @@ Un skill est un dossier d’instructions que l’agent consulte au moment voulu.
 | [Detach-product-spec](skills/detach-product-spec/README.md#français) | Rédiger une spécification sans rien inventer |
 | [Detach-product-news](skills/detach-product-news/README.md#français) | Annoncer une nouveauté, un retard ou un incident |
 
+### Exemples
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="skills/detach-product-context/README.md#français"><img src="assets/exemples/detach-product-context.webp" alt="Les informations éparses trouvent leur place. Le budget manque, et la page le dit." width="100%"></a><br><b>Detach-product-context</b><br>Les informations éparses trouvent leur place. Le budget manque, et la page le dit.</td>
+<td width="50%" valign="top"><a href="skills/detach-product-interviews/README.md#français"><img src="assets/exemples/detach-product-interviews.webp" alt="Une question qui soufflait la réponse est remplacée. Ce que répond le client est classé dans les faits." width="100%"></a><br><b>Detach-product-interviews</b><br>Une question qui soufflait la réponse est remplacée. Ce que répond le client est classé dans les faits.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="skills/detach-product-market/README.md#français"><img src="assets/exemples/detach-product-market.webp" alt="Chaque case indique sa source. Sans source fiable, elle reste « à vérifier »." width="100%"></a><br><b>Detach-product-market</b><br>Chaque case indique sa source. Sans source fiable, elle reste « à vérifier ».</td>
+<td width="50%" valign="top"><a href="skills/detach-product-roadmap/README.md#français"><img src="assets/exemples/detach-product-roadmap.webp" alt="Un développeur part en mai : l’export passe dans la colonne suivante." width="100%"></a><br><b>Detach-product-roadmap</b><br>Un développeur part en mai : l’export passe dans la colonne suivante.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="skills/detach-product-spec/README.md#français"><img src="assets/exemples/detach-product-spec.webp" alt="« Il faut un bouton Export » devient un exemple que l’équipe peut tester." width="100%"></a><br><b>Detach-product-spec</b><br>« Il faut un bouton Export » devient un exemple que l’équipe peut tester.</td>
+<td width="50%" valign="top"><a href="skills/detach-product-news/README.md#français"><img src="assets/exemples/detach-product-news.webp" alt="Une nouveauté donne une note de version, un e-mail et un post." width="100%"></a><br><b>Detach-product-news</b><br>Une nouveauté donne une note de version, un e-mail et un post.</td>
+</tr>
+</table>
+
 ### Installation
 
 Pour installer un skill, lancez cette commande dans le dossier de votre projet, en remplaçant `detach-product-spec` par le nom de votre choix :
@@ -49,6 +66,25 @@ A skill is a folder of instructions that your agent reads when it needs them. Th
 | [Detach-product-roadmap](skills/detach-product-roadmap/README.md#english) | Choose what comes first and explain why |
 | [Detach-product-spec](skills/detach-product-spec/README.md#english) | Write a product spec without making anything up |
 | [Detach-product-news](skills/detach-product-news/README.md#english) | Announce a release, a delay or an incident |
+
+### Examples
+
+The text in the pictures is in French.
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="skills/detach-product-context/README.md#english"><img src="assets/exemples/detach-product-context.webp" alt="Scattered facts find their place. The budget is missing, and the page says so." width="100%"></a><br><b>Detach-product-context</b><br>Scattered facts find their place. The budget is missing, and the page says so.</td>
+<td width="50%" valign="top"><a href="skills/detach-product-interviews/README.md#english"><img src="assets/exemples/detach-product-interviews.webp" alt="A question that hinted at its own answer is replaced. The customer’s reply is filed as a fact." width="100%"></a><br><b>Detach-product-interviews</b><br>A question that hinted at its own answer is replaced. The customer’s reply is filed as a fact.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="skills/detach-product-market/README.md#english"><img src="assets/exemples/detach-product-market.webp" alt="Every cell shows its source. Without a reliable one, it stays marked “to check”." width="100%"></a><br><b>Detach-product-market</b><br>Every cell shows its source. Without a reliable one, it stays marked “to check”.</td>
+<td width="50%" valign="top"><a href="skills/detach-product-roadmap/README.md#english"><img src="assets/exemples/detach-product-roadmap.webp" alt="A developer leaves in May, so the export feature moves to the next column." width="100%"></a><br><b>Detach-product-roadmap</b><br>A developer leaves in May, so the export feature moves to the next column.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="skills/detach-product-spec/README.md#english"><img src="assets/exemples/detach-product-spec.webp" alt="“We need an Export button” becomes an example the team can test." width="100%"></a><br><b>Detach-product-spec</b><br>“We need an Export button” becomes an example the team can test.</td>
+<td width="50%" valign="top"><a href="skills/detach-product-news/README.md#english"><img src="assets/exemples/detach-product-news.webp" alt="One new feature becomes a release note, an email and a post." width="100%"></a><br><b>Detach-product-news</b><br>One new feature becomes a release note, an email and a post.</td>
+</tr>
+</table>
 
 ### Install
 
