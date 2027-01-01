@@ -10,14 +10,16 @@ Six skills pour les product managers qui travaillent avec un agent, comme Claude
 
 Un skill est un dossier d’instructions que l’agent consulte au moment voulu. Les instructions sont en anglais, mais votre agent vous répond dans votre langue.
 
+La page de chaque skill présente, en images, tout ce que vous pouvez lui demander.
+
 | Skill | Utilité |
 | --- | --- |
-| [Detach-product-context](skills/detach-product-context/README.md#français) | Réunir sur une page ce que tout le monde doit savoir du produit |
-| [Detach-product-interviews](skills/detach-product-interviews/README.md#français) | Préparer des entretiens et établir ce qui a vraiment été dit |
-| [Detach-product-market](skills/detach-product-market/README.md#français) | Comparer votre produit aux autres options de vos clients |
-| [Detach-product-roadmap](skills/detach-product-roadmap/README.md#français) | Choisir ce qu’on fait en premier et expliquer pourquoi |
-| [Detach-product-spec](skills/detach-product-spec/README.md#français) | Rédiger une spécification sans rien inventer |
-| [Detach-product-news](skills/detach-product-news/README.md#français) | Annoncer une nouveauté, un retard ou un incident |
+| [Detach-product-context](skills/detach-product-context/README.md#français) | Réunir sur une page ce que tout le monde doit savoir du produit<br><sub>Réunir les faits sur une page · Garder la page à jour · Faire lire la page par les agents</sub> |
+| [Detach-product-interviews](skills/detach-product-interviews/README.md#français) | Préparer des entretiens et établir ce qui a vraiment été dit<br><sub>Préparer les entretiens · Demander l’accord des participants · Établir ce que les personnes ont dit · Vérifier une synthèse existante</sub> |
+| [Detach-product-market](skills/detach-product-market/README.md#français) | Comparer votre produit aux autres options de vos clients<br><sub>Comparer pour décider · Vérifier un prix ou une affirmation · Relire, mettre à jour ou publier</sub> |
+| [Detach-product-roadmap](skills/detach-product-roadmap/README.md#français) | Choisir ce qu’on fait en premier et expliquer pourquoi<br><sub>Choisir ce qui passe en premier · Tester la solidité d’un ordre · Présenter la feuille de route · Refuser une demande ou réviser le plan</sub> |
+| [Detach-product-spec](skills/detach-product-spec/README.md#français) | Rédiger une spécification sans rien inventer<br><sub>Décider si un problème mérite qu’on s’y intéresse · Rédiger la spécification · Découper en user stories · Relire une spec ou vérifier un lancement</sub> |
+| [Detach-product-news](skills/detach-product-news/README.md#français) | Annoncer une nouveauté, un retard ou un incident<br><sub>Annoncer une nouvelle version · Faire un point d’avancement · Annoncer une mauvaise nouvelle</sub> |
 
 ### Exemples
 
@@ -32,7 +34,7 @@ Un skill est un dossier d’instructions que l’agent consulte au moment voulu.
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="skills/detach-product-spec/README.md#français"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/exemples/detach-product-spec.jpg"><img src="assets/exemples/detach-product-spec.webp" alt="« Il faut un bouton Export » devient un exemple que l’équipe peut tester." width="100%"></picture></a><br><b>Detach-product-spec</b></td>
-<td width="50%" valign="top"><a href="skills/detach-product-news/README.md#français"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/exemples/detach-product-news.jpg"><img src="assets/exemples/detach-product-news.webp" alt="Une nouveauté donne une note de version, un e-mail et un post." width="100%"></picture></a><br><b>Detach-product-news</b></td>
+<td width="50%" valign="top"><a href="skills/detach-product-news/README.md#français"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/exemples/detach-product-news.jpg"><img src="assets/exemples/detach-product-news.webp" alt="Une nouveauté donne une note de version, un e-mail et un message dans l’appli." width="100%"></picture></a><br><b>Detach-product-news</b></td>
 </tr>
 </table>
 
@@ -58,14 +60,16 @@ Six skills for product managers who work with an agent such as Claude Code or Co
 
 A skill is a folder of instructions that your agent reads when it needs them. The instructions are in English, but your agent replies in your language.
 
+Each skill’s page lists everything you can ask it for, with pictures.
+
 | Skill | What it's for |
 | --- | --- |
-| [Detach-product-context](skills/detach-product-context/README.md#english) | Put what everyone needs to know about the product on one page |
-| [Detach-product-interviews](skills/detach-product-interviews/README.md#english) | Prepare user interviews and find out what people really said |
-| [Detach-product-market](skills/detach-product-market/README.md#english) | Compare your product with whatever else customers could use |
-| [Detach-product-roadmap](skills/detach-product-roadmap/README.md#english) | Choose what comes first and explain why |
-| [Detach-product-spec](skills/detach-product-spec/README.md#english) | Write a product spec without making anything up |
-| [Detach-product-news](skills/detach-product-news/README.md#english) | Announce a release, a delay or an incident |
+| [Detach-product-context](skills/detach-product-context/README.md#english) | Put what everyone needs to know about the product on one page<br><sub>Put the facts on one page · Keep the page up to date · Get agents to read the page</sub> |
+| [Detach-product-interviews](skills/detach-product-interviews/README.md#english) | Prepare user interviews and find out what people really said<br><sub>Prepare the interviews · Ask participants for consent · Work out what people said · Check an existing summary</sub> |
+| [Detach-product-market](skills/detach-product-market/README.md#english) | Compare your product with whatever else customers could use<br><sub>Compare to make a decision · Check a price or a claim · Review, update or publish</sub> |
+| [Detach-product-roadmap](skills/detach-product-roadmap/README.md#english) | Choose what comes first and explain why<br><sub>Choose what comes first · Test how solid an order is · Present the roadmap · Turn down a request or revise the plan</sub> |
+| [Detach-product-spec](skills/detach-product-spec/README.md#english) | Write a product spec without making anything up<br><sub>Decide whether a problem deserves attention · Write the spec · Split the work into user stories · Review a spec or check a launch</sub> |
+| [Detach-product-news](skills/detach-product-news/README.md#english) | Announce a release, a delay or an incident<br><sub>Announce a new version · Write a progress update · Break bad news</sub> |
 
 ### Examples
 
@@ -80,7 +84,7 @@ A skill is a folder of instructions that your agent reads when it needs them. Th
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="skills/detach-product-spec/README.md#english"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/exemples/detach-product-spec-en.jpg"><img src="assets/exemples/detach-product-spec-en.webp" alt="“We need an Export button” becomes an example the team can test." width="100%"></picture></a><br><b>Detach-product-spec</b></td>
-<td width="50%" valign="top"><a href="skills/detach-product-news/README.md#english"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/exemples/detach-product-news-en.jpg"><img src="assets/exemples/detach-product-news-en.webp" alt="One new feature becomes a release note, an email and a post." width="100%"></picture></a><br><b>Detach-product-news</b></td>
+<td width="50%" valign="top"><a href="skills/detach-product-news/README.md#english"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/exemples/detach-product-news-en.jpg"><img src="assets/exemples/detach-product-news-en.webp" alt="One new feature becomes a release note, an email and an in-app message." width="100%"></picture></a><br><b>Detach-product-news</b></td>
 </tr>
 </table>
 
